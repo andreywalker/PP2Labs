@@ -2,10 +2,10 @@ from random import randint, randrange
 from pygame.locals import *
 import random
 import pygame
-import psycopg2
+import sqlite3
 import time
 
-conn = psycopg2.connect(dbname='postgres', user='postgres', password='53515759sql', host='localhost')
+conn = sqlite3.connect("snake.db")
 cursor = conn.cursor()
 
 tname="st0"
